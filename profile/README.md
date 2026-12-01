@@ -8,7 +8,7 @@ People can discover others, be found through their interests and contributions, 
 
 | Repository | Purpose |
 | --- | --- |
-| [OZ Knowledge](https://github.com/0pzhq/0pzhq.github.io) | Product knowledge, concepts, architecture and human use cases. |
+| [OZ Knowledge](https://github.com/0pzhq/0pzhq.github.io) | Opportunity Zone concepts, human possibilities, use cases and public architecture. |
 | [OZ Taxonomy](https://github.com/0pzhq/oz-taxonomy) | Multilingual taxonomy of human interests, activities, needs, skills and opportunities. |
 | [OZ Agent](https://github.com/0pzhq/oz-agent) | AI agent skill, persistent network client and programmatic API. |
 
